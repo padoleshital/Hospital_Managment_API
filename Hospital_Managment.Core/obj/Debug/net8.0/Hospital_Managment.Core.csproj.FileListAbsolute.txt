@@ -1,0 +1,12 @@
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\bin\Debug\net8.0\Hospital_Managment.Core.deps.json
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\bin\Debug\net8.0\Hospital_Managment.Core.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\bin\Debug\net8.0\Hospital_Managment.Core.pdb
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\obj\Debug\net8.0\Hospital_Managment.Core.csproj.AssemblyReference.cache
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\obj\Debug\net8.0\Hospital_Managment.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\obj\Debug\net8.0\Hospital_Managment.Core.AssemblyInfoInputs.cache
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\obj\Debug\net8.0\Hospital_Managment.Core.AssemblyInfo.cs
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\obj\Debug\net8.0\Hospital_Managment.Core.csproj.CoreCompileInputs.cache
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\obj\Debug\net8.0\Hospital_Managment.Core.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\obj\Debug\net8.0\refint\Hospital_Managment.Core.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\obj\Debug\net8.0\Hospital_Managment.Core.pdb
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Core\obj\Debug\net8.0\ref\Hospital_Managment.Core.dll

@@ -1,0 +1,15 @@
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\bin\Debug\net8.0\Hospital_Managment.Application.deps.json
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\bin\Debug\net8.0\Hospital_Managment.Application.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\bin\Debug\net8.0\Hospital_Managment.Application.pdb
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\Hospital_Managment.Application.csproj.AssemblyReference.cache
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\Hospital_Managment.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\Hospital_Managment.Application.AssemblyInfoInputs.cache
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\Hospital_Managment.Application.AssemblyInfo.cs
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\Hospital_Managment.Application.csproj.CoreCompileInputs.cache
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\Hospital.B11A5228.Up2Date
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\Hospital_Managment.Application.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\refint\Hospital_Managment.Application.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\Hospital_Managment.Application.pdb
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\obj\Debug\net8.0\ref\Hospital_Managment.Application.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\bin\Debug\net8.0\Hospital_Managment.Domain.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_Managment.Application\bin\Debug\net8.0\Hospital_Managment.Domain.pdb

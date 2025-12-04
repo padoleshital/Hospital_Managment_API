@@ -1,0 +1,6 @@
+@Hospital_Managment_HostAddress = http://localhost:5293
+
+GET {{Hospital_Managment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

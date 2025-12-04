@@ -1,0 +1,21 @@
+﻿# Build files
+bin/
+obj/
+
+# Visual Studio folder
+.vs/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+
+# Logs
+*.log
+
+# Environment
+appsettings.Development.json
+appsettings.Local.json
+
+# Other
+*.db

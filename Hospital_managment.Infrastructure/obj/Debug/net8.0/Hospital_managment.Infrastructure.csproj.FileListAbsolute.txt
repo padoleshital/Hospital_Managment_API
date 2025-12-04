@@ -1,0 +1,17 @@
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\bin\Debug\net8.0\Hospital_managment.Infrastructure.deps.json
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\bin\Debug\net8.0\Hospital_managment.Infrastructure.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\bin\Debug\net8.0\Hospital_managment.Infrastructure.pdb
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\bin\Debug\net8.0\Hospital_Managment.Application.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\bin\Debug\net8.0\Hospital_Managment.Application.pdb
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\Hospital_managment.Infrastructure.csproj.AssemblyReference.cache
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\Hospital_managment.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\Hospital_managment.Infrastructure.AssemblyInfoInputs.cache
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\Hospital_managment.Infrastructure.AssemblyInfo.cs
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\Hospital_managment.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\Hospital_managment.Infrastructure.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\refint\Hospital_managment.Infrastructure.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\Hospital_managment.Infrastructure.pdb
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\ref\Hospital_managment.Infrastructure.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\bin\Debug\net8.0\Hospital_Managment.Domain.dll
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\bin\Debug\net8.0\Hospital_Managment.Domain.pdb
+D:\Full_Stack Project\Store_Managment\Hospital_Managment\Hospital_managment.Infrastructure\obj\Debug\net8.0\Hospital.896FD833.Up2Date
